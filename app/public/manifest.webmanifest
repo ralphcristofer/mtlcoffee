@@ -1,0 +1,9 @@
+{
+  "name": "MTL Coffee",
+  "short_name": "MTL Coffee",
+  "description": "Made with love — Coffee, Matchalovers & Choco-Bliss.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f7f2",
+  "theme_color": "#2f6e4e"
+}

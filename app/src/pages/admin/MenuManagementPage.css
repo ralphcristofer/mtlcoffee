@@ -1,0 +1,105 @@
+.menu-tag-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.menu-tag-pill {
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: background-color 0.12s ease, border-color 0.12s ease;
+}
+
+.menu-tag-pill:hover {
+  border-color: var(--primary);
+}
+
+.menu-tag-pill.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--primary-contrast);
+}
+
+.menu-mgmt-section-head {
+  padding-bottom: 6px;
+  border-bottom: 1.5px solid var(--border);
+}
+
+.menu-mgmt-section-title {
+  font-size: 1.15rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.menu-mgmt-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.menu-item-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.84rem;
+  font-weight: 600;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.menu-item-switch:hover:not(:disabled) {
+  border-color: var(--primary);
+  background: var(--surface-muted);
+}
+
+.menu-item-switch:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.menu-item-switch-track {
+  position: relative;
+  width: 34px;
+  height: 20px;
+  border-radius: 999px;
+  background: var(--border);
+  transition: background-color 0.15s ease;
+}
+
+.menu-item-switch.is-on .menu-item-switch-track {
+  background: var(--primary);
+}
+
+.menu-item-switch-knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--primary-contrast);
+  transition: transform 0.15s ease;
+}
+
+.menu-item-switch.is-on .menu-item-switch-knob {
+  transform: translateX(14px);
+}
+
+.menu-item-switch-label {
+  min-width: 24px;
+  text-align: left;
+}

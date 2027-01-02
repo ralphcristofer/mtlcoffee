@@ -1,0 +1,78 @@
+.home-wrap {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+}
+
+.home-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 32px 24px 24px;
+  text-align: center;
+  align-items: center;
+  box-shadow: 0 12px 32px rgba(47, 110, 78, 0.08);
+}
+
+.home-card > * {
+  width: 100%;
+}
+
+.home-kicker {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--primary);
+}
+
+.home-hero-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--primary);
+}
+
+.home-hero-title .arched-title-svg {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+}
+
+.home-hero-title .arched-title-text {
+  font-family: var(--display);
+  font-size: 52px;
+  font-weight: 700;
+  fill: currentColor;
+  letter-spacing: 0.02em;
+}
+
+.home-hero-title .wavy-divider {
+  width: 112px;
+  height: auto;
+  margin-top: -6px;
+}
+
+.home-mascot {
+  width: 92px;
+  height: auto;
+  margin: 0 auto;
+  color: var(--primary);
+}
+
+.home-subtitle {
+  font-size: 0.95rem;
+}
+
+.home-footer {
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.home-admin-link {
+  font-size: 0.875rem;
+}
+
+.home-admin-link:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}

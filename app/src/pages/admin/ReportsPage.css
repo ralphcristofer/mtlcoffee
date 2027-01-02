@@ -1,0 +1,72 @@
+.report-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.report-stat-value {
+  font-size: 1.5rem;
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.report-table th,
+.report-table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.report-table .num {
+  text-align: right;
+}
+
+.unpaid-row {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.unpaid-order-block {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.unpaid-order-block:last-child {
+  border-bottom: none;
+}
+
+.unpaid-order-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+  padding-top: 4px;
+}
+
+.report-partial-input {
+  min-height: 36px;
+  padding: 6px 10px;
+  width: 100px;
+}
+
+.expense-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+@media (max-width: 820px) {
+  .report-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .report-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
